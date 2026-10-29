@@ -33,3 +33,6 @@ Individual team members' responsibilities and contributions will be documented i
 
 ## Project Status
 Currently in the planning and documentation stage.
+
+## Team Contributions
+- **Tanzin Akter** : Created profile, skills and interest file (team/tanzin.md)
