@@ -36,3 +36,34 @@ Currently in the planning and documentation stage.
 
 ## Team Contributions
 - **Tanzin Akter** : Created profile, skills and interest file (team/tanzin.md)
+
+## Prerequisites
+
+- Node.js
+- Git
+- Visual Studio Code
+
+## Project Structure
+
+```text
+team-toolkit-13/
+├── team/
+│   ├── sanjana.md
+│   └── tanzin.md
+├── unit_converter.js
+├── README.md
+├── .gitignore
+└── .gitattributes
+```
+
+## How to Run
+
+1. Open the project folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Run the Unit Converter:
+
+```bash
+node unit_converter.js
+```
+
+4. Follow the on-screen menu and enter an option from 1 to 4.
