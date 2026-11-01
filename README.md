@@ -1,47 +1,55 @@
 # Library Management System
 
 ## Project Overview
-This project is developed as part of the Git & GitHub Team Assignment.
 
-The Library Management System is intended to organize library-related activities, including book searching, issuing and returning books, and managing library members.
+The Library Management System is developed as part of the Git & GitHub Team Assignment.
+
+The project aims to organize library activities, including searching books, issuing and returning books, and managing library members.
 
 ## Team Information
+
 - **Team Name:** Team Toolkit
-- **Group:** 13
+- **Group Number:** 13
 - **Repository:** team-toolkit-13
 
 ## Product Backlog
+
 1. Search Books
 2. Issue and Return Books
 3. Manage Library Members
 
+## Project Objectives
+
+- Organize library book information.
+- Make book searching easier.
+- Manage book issuing and returning activities.
+- Maintain library member information.
+
 ## Project Workflow
+
 1. Requirements Analysis
 2. System Design
 3. Implementation Planning
-4. Project Documentation
-5. Testing and Review
+4. Development
+5. Testing and Documentation
+6. Final Review
 
-## Team Contributions
-Individual team members' responsibilities and contributions will be documented in their respective profile files.
+## Technologies Used
 
-## Technologies
 - Git
 - GitHub
 - GitHub Desktop
 - Visual Studio Code
-
-## Project Status
-Currently in the planning and documentation stage.
+- Markdown
 
 ## Team Contributions
-- **Tanzin Akter** : Created profile, skills and interest file (team/tanzin.md)
 
-## Prerequisites
+Team members contribute to the project through individual tasks, documentation, and collaborative GitHub workflows.
 
-- Node.js
-- Git
-- Visual Studio Code
+- **Sanjana Akter:** Project repository management, project structure, and team coordination.
+- **Tanzin Akter:** Team member profile, skills, and interests documentation (`team/tanzin.md`).
+
+*Update these contributions according to the actual work completed by each member.*
 
 ## Project Structure
 
@@ -50,20 +58,39 @@ team-toolkit-13/
 ├── team/
 │   ├── sanjana.md
 │   └── tanzin.md
-├── unit_converter.js
 ├── README.md
 ├── .gitignore
 └── .gitattributes
 ```
 
-## How to Run
+## Project Workflow Using GitHub
 
-1. Open the project folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Run the Unit Converter:
+- GitHub Issues for task management.
+- Feature branches for individual contributions.
+- Pull Requests for reviewing changes.
+- Merging approved changes into the main branch.
+- GitHub repository for project collaboration.
 
-```bash
-node unit_converter.js
-```
+## Testing and Documentation
 
-4. Follow the on-screen menu and enter an option from 1 to 4.
+The team will review project requirements, verify completed contributions, check documentation, and perform a final project review before submission.
+
+## Project Status
+
+**Status:** Planning and Documentation / Development in Progress.
+
+The project structure, team profiles, repository setup, and collaborative GitHub workflow are being organized as part of the assignment.
+
+## Future Enhancements
+
+- Book search functionality.
+- Book issuing and returning system.
+- Library member management.
+- Book availability tracking.
+
+## How to Use
+
+1. Clone the repository.
+2. Open the project folder in Visual Studio Code.
+3. Review the README and team documentation.
+4. Follow the project issues and contribution guidelines.
