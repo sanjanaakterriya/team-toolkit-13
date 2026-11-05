@@ -47,9 +47,7 @@ The project aims to organize library activities, including searching books, issu
 Team members contribute to the project through individual tasks, documentation, and collaborative GitHub workflows.
 
 - **Sanjana Akter:** Project repository management, project structure, and team coordination.
-- **Tanzin Akter:** Team member profile, skills, and interests documentation, testing the features, testing documentation. (`team/tanzin.md` , v1.0.md).
-
-*Update these contributions according to the actual work completed by each member.*
+- **Tanzin Akter:** Team member profile, skills, and interests documentation, testing the features, testing documentation. (`team/tanzin.md , v1.0.md`).
 
 ## Project Structure
 
