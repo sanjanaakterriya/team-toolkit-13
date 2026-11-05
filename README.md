@@ -47,7 +47,7 @@ The project aims to organize library activities, including searching books, issu
 Team members contribute to the project through individual tasks, documentation, and collaborative GitHub workflows.
 
 - **Sanjana Akter:** Project repository management, project structure, and team coordination.
-- **Tanzin Akter:** Team member profile, skills, and interests documentation (`team/tanzin.md`).
+- **Tanzin Akter:** Team member profile, skills, and interests documentation, testing the features, testing documentation. (`team/tanzin.md` , v1.0.md).
 
 *Update these contributions according to the actual work completed by each member.*
 
@@ -94,3 +94,13 @@ The project structure, team profiles, repository setup, and collaborative GitHub
 2. Open the project folder in Visual Studio Code.
 3. Review the README and team documentation.
 4. Follow the project issues and contribution guidelines.
+
+- **Tanzin:** Created profile, tested the features, and prepared the v1.0 documentation (docs/v1.0.md)
+
+## How to Run
+1. Install Node.js
+2. Open a terminal in the project folder
+3. Run: node main_menu.js
+
+## Documentation
+See docs/v1.0.md for the feature list and test checklist.
